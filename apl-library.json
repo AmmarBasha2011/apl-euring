@@ -3,7 +3,7 @@
  "package": "euring",
  "version": "1.0.0",
  "title": "مكتبة euring للغة APL",
- "description": "مكتبة euring للغة APL. كلمات عربية للغة APL تلف حزمة euring.",
+ "description": "تحليل بيانات حلقات الطيور EURING بأسماء عربية: التحقق من أنواع الحقول وقيمها.",
  "entry": "euring_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
